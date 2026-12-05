@@ -1,5 +1,5 @@
 {
-  "name": "bharat-utils",
+  "name": "@yogeshwaran73/bharat-utils",
   "version": "0.1.0",
   "description": "Tiny, zero-dependency helpers for Indian developers: PAN, GSTIN, IFSC, UPI, Aadhaar validation, ₹ lakh/crore formatting, financial-year dates and more.",
   "keywords": [
