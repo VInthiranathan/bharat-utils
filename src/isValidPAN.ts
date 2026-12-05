@@ -1,14 +1,16 @@
 /**
- * Validate PAN card format.
+ * Checks whether a string is a validly formatted PAN (Permanent Account Number).
  *
- * TODO: Not implemented yet. See GitHub issue #1 and CONTRIBUTING.md.
+ * A PAN has 5 uppercase letters, 4 digits and 1 uppercase letter.
+ * Surrounding spaces are ignored and lowercase input is accepted.
  *
  * @example
  *   isValidPAN("ABCDE1234F") // true
  *   isValidPAN("abcde1234f") // true
- *   isValidPAN("ABCD1234F") // false
- *   isValidPAN("") // false
+ *   isValidPAN("ABCD1234F")  // false
+ *   isValidPAN("")           // false
  */
 export function isValidPAN(value: string): boolean {
-  throw new Error("isValidPAN is not implemented yet. Pick up issue #1!");
+  if (typeof value !== "string") return false;
+  return /^[A-Z]{5}[0-9]{4}[A-Z]$/.test(value.trim().toUpperCase());
 }
