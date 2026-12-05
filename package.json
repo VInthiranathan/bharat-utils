@@ -1,5 +1,5 @@
 {
-  "name": "@yogeshwaran73/bharat-utils",
+  "name": "@yogeshwarans7/bharat-utils",
   "version": "0.1.0",
   "description": "Tiny, zero-dependency helpers for Indian developers: PAN, GSTIN, IFSC, UPI, Aadhaar validation, ₹ lakh/crore formatting, financial-year dates and more.",
   "keywords": [
@@ -21,7 +21,7 @@
   "author": "Yogeshwaran73",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Yogeshwaran73/bharat-utils.git"
+    "url": "git+https://github.com/Yogeshwaran73/bharat-utils.git"
   },
   "homepage": "https://github.com/Yogeshwaran73/bharat-utils#readme",
   "bugs": {

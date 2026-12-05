@@ -13,13 +13,13 @@ Languages: English
 ## Install
 
 ```bash
-npm install @yogeshwaran73/bharat-utils
+npm install @yogeshwarans7/bharat-utils
 ```
 
 ## Usage
 
 ```ts
-import { isValidPincode, isValidPAN, formatINR, getFinancialYear } from "@yogeshwaran73/bharat-utils";
+import { isValidPincode, isValidPAN, formatINR, getFinancialYear } from "@yogeshwarans7/bharat-utils";
 
 isValidPincode("110001");          // true
 isValidPAN("ABCDE1234F");          // true
