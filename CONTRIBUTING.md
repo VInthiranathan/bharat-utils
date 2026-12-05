@@ -19,9 +19,9 @@ git checkout -b my-feature
 
 ## 3. Write the code
 
-Each function already has a file in `src/` with a stub that throws `"not implemented"`. Replace the stub with your code.
+Every unfinished function (🚧 in the README) already has a file in `src/` with a stub that throws `"not implemented"`. Replace the stub with your code.
 
-**Copy the pattern from the finished example:**
+**Copy the pattern from any finished function, for example:**
 
 - `src/isValidPincode.ts`: the implementation
 - `tests/isValidPincode.test.ts`: the tests
@@ -56,6 +56,19 @@ On GitHub, click **Compare & pull request**. Write `Closes #<issue number>` in t
 
 You can do it all in the browser. Open your fork, press the **`.`** key to open the web editor (github.dev), edit the files, commit to a new branch, then open a PR. CI will run the tests for you.
 
+## Proposing a new helper
+
+Got an idea for something Indian developers keep rewriting? [Open an issue](../../issues/new) describing:
+
+- what the function does, with 3–4 input → output examples
+- where the rules come from (an official source, if there is one)
+
+Once a maintainer labels it `good first issue` or `help wanted`, anyone (including you) can pick it up.
+
 ## Commit message style
 
 `feat: add <function>`, `test: ...`, `docs: ...`, `fix: ...`
+
+## Releases
+
+The package is published on npm as [`@yogeshwarans7/bharat-utils`](https://www.npmjs.com/package/@yogeshwarans7/bharat-utils). Maintainers publish new versions after merging; contributors don't need to do anything for releases.
