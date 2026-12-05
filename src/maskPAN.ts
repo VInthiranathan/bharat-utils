@@ -1,12 +1,13 @@
 /**
  * Mask PAN numbers for display.
  *
- * TODO: Not implemented yet. See GitHub issue #19 and CONTRIBUTING.md.
- *
  * @example
  *   maskPAN("ABCDE1234F") // "XXXXXX234F"
  *   maskPAN("abcde1234f") // "XXXXXX234F"
  */
 export function maskPAN(value: string): string {
-  throw new Error("maskPAN is not implemented yet. Pick up issue #19!");
+    if (typeof value !== "string") throw new Error("PAN must be a string");
+    const pan = value.trim().toUpperCase();
+    if (pan.length !== 10) throw new Error("PAN must be 10 characters");
+    return "X".repeat(6) + pan.slice(-4);
 }
