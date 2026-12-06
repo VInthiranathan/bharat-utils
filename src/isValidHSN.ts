@@ -1,14 +1,15 @@
+import { compact } from "./internal/text";
+
 /**
- * Validate HSN/SAC code format.
- *
- * Accepts exactly 4, 6, or 8 ASCII digits.
+ * Checks an HSN or SAC code: 4, 6 or 8 digits. Invoices usually need 4 or 6
+ * depending on turnover, and 8 for exports.
  *
  * @example
- *   isValidHSN("8471") // true
- *   isValidHSN("847130") // true
+ *   isValidHSN("8471")     // true
  *   isValidHSN("84713010") // true
- *   isValidHSN("84713") // false
+ *   isValidHSN("84713")    // false
  */
 export function isValidHSN(value: string): boolean {
-  return /^\d{4}(?:\d{2}){0,2}$/.test(value);
+  const code = compact(value);
+  return code !== null && /^\d{4}(?:\d{2}){0,2}$/.test(code);
 }

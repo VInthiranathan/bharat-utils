@@ -1,4 +1,3 @@
-
 import { describe, expect, it } from "vitest";
 import { isValidIndianMobile } from "../src";
 
@@ -36,5 +35,4 @@ describe("isValidIndianMobile", () => {
     expect(isValidIndianMobile("abcdefghij")).toBe(false);
     expect(isValidIndianMobile("")).toBe(false);
   });
-
 });

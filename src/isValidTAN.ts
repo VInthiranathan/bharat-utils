@@ -1,10 +1,14 @@
+import { compact } from "./internal/text";
+
 /**
- * Check whether a TAN has four letters, five digits, and a final letter.
+ * Checks a TAN (Tax Deduction and Collection Account Number): 4 letters,
+ * 5 digits, 1 letter.
  *
  * @example
  *   isValidTAN("MUMA12345B") // true
- *   isValidTAN("MUM12345B") // false
+ *   isValidTAN("MUM12345B")  // false
  */
 export function isValidTAN(value: string): boolean {
-  return typeof value === "string" && /^[a-z]{4}[0-9]{5}[a-z]$/i.test(value);
+  const tan = compact(value);
+  return tan !== null && /^[A-Z]{4}\d{5}[A-Z]$/.test(tan);
 }

@@ -15,10 +15,14 @@ describe("isValidHSN", () => {
     expect(isValidHSN("847130101")).toBe(false);
   });
 
+  it("ignores surrounding spaces, like the other validators", () => {
+    expect(isValidHSN(" 8471 ")).toBe(true);
+    expect(isValidHSN("8471 30")).toBe(true);
+  });
+
   it("rejects non-digit characters", () => {
     expect(isValidHSN("ABCD")).toBe(false);
     expect(isValidHSN("8471AB")).toBe(false);
-    expect(isValidHSN("8471  ")).toBe(false);
     expect(isValidHSN("")).toBe(false);
   });
 });
