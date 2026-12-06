@@ -3,6 +3,7 @@
 **भारतीय डेव्हलपर्ससाठी छोटे, शून्य-अवलंबित्व (zero-dependency) हेल्पर्स.** PAN, GSTIN, IFSC, UPI आणि Aadhaar चे स्वरूप तपासा, ₹ लाख आणि कोटीमध्ये स्वरूपित करा, भारतीय आर्थिक वर्षांसोबत काम करा, आणि बरेच काही.
 
 [![CI](https://github.com/Yogeshwaran73/bharat-utils/actions/workflows/ci.yml/badge.svg)](https://github.com/Yogeshwaran73/bharat-utils/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/@yogeshwarans7/bharat-utils)](https://www.npmjs.com/package/@yogeshwarans7/bharat-utils)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
@@ -13,13 +14,13 @@
 ## स्थापना (Install)
 
 ```bash
-npm install bharat-utils
+npm install @yogeshwarans7/bharat-utils
 ```
 
 ## वापर (Usage)
 
 ```ts
-import { isValidPincode, isValidPAN, formatINR, getFinancialYear } from "bharat-utils";
+import { isValidPincode, isValidPAN, formatINR, getFinancialYear } from "@yogeshwarans7/bharat-utils";
 
 isValidPincode("110001");          // true
 isValidPAN("ABCDE1234F");          // true
@@ -59,6 +60,8 @@ getFinancialYear(new Date());      // "FY 2026-27"
 | `toIST` | Date ला IST ISO स्ट्रिंगमध्ये रूपांतरित करा | ✅ झाले |
 | `getFinancialYear` | भारतीय आर्थिक वर्षाचे लेबल मिळवा | ✅ झाले |
 | `getFYQuarter` | भारतीय आर्थिक वर्षाचा तिमाही मिळवा | ✅ झाले |
+
+🚧 अशी खूण केलेली फंक्शन्स निर्यात (export) केलेली आहेत, परंतु अद्याप अंमलात आणलेली नाहीत. त्यांचा इश्यू पूर्ण होईपर्यंत त्यांना कॉल केल्यास "not implemented" असा एरर येतो.
 
 ## गोपनीयता (Privacy)
 
