@@ -1,7 +1,7 @@
 /**
  * Validate HSN/SAC code format.
  *
- * TODO: Not implemented yet. See GitHub issue #11 and CONTRIBUTING.md.
+ * Accepts exactly 4, 6, or 8 ASCII digits.
  *
  * @example
  *   isValidHSN("8471") // true
@@ -10,5 +10,5 @@
  *   isValidHSN("84713") // false
  */
 export function isValidHSN(value: string): boolean {
-  throw new Error("isValidHSN is not implemented yet. Pick up issue #11!");
+  return /^\d{4}(?:\d{2}){0,2}$/.test(value);
 }
