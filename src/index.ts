@@ -48,6 +48,7 @@ export { toLakhCrore } from "./toLakhCrore";
 export { numberToWordsIndian } from "./numberToWordsIndian";
 export { toDevanagariDigits } from "./toDevanagariDigits";
 export { fromDevanagariDigits } from "./fromDevanagariDigits";
+export { toIndicDigits, fromIndicDigits, type IndicScript } from "./indicDigits";
 
 // Dates
 export type { DateOptions } from "./internal/dates";
