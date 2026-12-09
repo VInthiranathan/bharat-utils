@@ -1,3 +1,5 @@
+import { requireString } from "./internal/text";
+
 /**
  * Convert 0-9 to Devanagari digits.
  *
@@ -6,5 +8,7 @@
  *   toDevanagariDigits("Year 2026") // "Year २०२६"
  */
 export function toDevanagariDigits(input: string): string {
-  return input.replace(/[0-9]/g, (digit) => String.fromCharCode(0x0966 + Number(digit)));
+  return requireString(input, "input").replace(/[0-9]/g, (digit) =>
+    String.fromCharCode(0x0966 + Number(digit)),
+  );
 }
