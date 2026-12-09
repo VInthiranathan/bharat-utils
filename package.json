@@ -1,6 +1,6 @@
 {
   "name": "@yogeshwarans7/bharat-utils",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Zero-dependency helpers for Indian developers: validate and parse PAN, GSTIN, IFSC, CIN, vehicle and licence numbers, split GST, build UPI links, format ₹ in lakh/crore and work with financial years.",
   "keywords": [
     "india",
